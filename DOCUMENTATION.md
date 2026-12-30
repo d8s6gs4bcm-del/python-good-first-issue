@@ -45,4 +45,31 @@ If you know basic Python and GitHub basics, you are good to go 👍
 - No unnecessary changes
 - Proper commit message
 
-Example:
+Example:A good pull request should have a clear title and explain exactly what was changed.
+
+Pull Request Title:
+Fix incorrect output in beginner calculator program
+
+Description:
+
+What I changed:
+
+Fixed an incorrect calculation in the calculator program.
+
+Updated the logic to return the correct result.
+
+Added a simple test to verify the calculation.
+
+Why I changed it:
+This fixes an issue that could cause incorrect results when users perform calculations.
+
+Testing:
+
+Ran the program successfully.
+
+Verified the corrected calculation.
+
+Confirmed that existing functionality still works.
+
+Related Issue:
+Closes #1
